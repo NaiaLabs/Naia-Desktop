@@ -5,7 +5,7 @@ AGENT-NAIA Desktop is a GUI Agent application that allows you to control your co
 ## Features
 
 - 🤖 Natural language control powered by Vision-Language Model
-- 🖥️ Screenshot and visual recognition support  
+- 🖥️ Screenshot and visual recognition support
 - 🎯 Precise mouse and keyboard control
 - 💻 Cross-platform support (Windows/MacOS/Browser)
 - 🔄 Real-time feedback and status display
@@ -40,6 +40,7 @@ npm install electron --save-dev
 
 3. Install project dependencies:
 ```bash
+npm install
 pnpm install
 ```
 
@@ -69,13 +70,11 @@ npm run dev:agent-naia
 ## Development
 
 ### Building
-
 ```bash
 npm run build
 ```
 
 ### Running in Development Mode
-
 ```bash
 npm run dev:agent-naia
 ```
